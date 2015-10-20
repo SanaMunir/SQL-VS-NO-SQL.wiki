@@ -25,23 +25,51 @@ Each relation is a collection of tables, which are called relations hence the na
 
 ##Disadvantages
 •	Structure limits
+
+
 •	Proper training required
+
+
 •	Limited concurrency control
+
+
 •	Performance
+
+
 •	Cost
+
+
 #Non _Relational Database or No SQL
 A non-relational database is a database that does not incorporate with tables in relational data base. It was introduce to met the large amount of data very easily as handled in relational data base
 ##Advantages:
 •	Simpler data model
+
+
 •	High performance
+
+
 •	Less server cost
+
+
 •	Big data
+
+
 •	Flexible
+
+
 ##Disadvantages:
 •	Compromised Consistency
+
+
 •	Compromised Reliability
+
+
 •	Lack of standardization
+
+
 •	Less security
+
+
 #SQL VS NO SQL
 ###Scale ability:
 SQL is vertical and NO SQL is horizontal.
@@ -56,6 +84,8 @@ In SQL performance is slow whereas NO SQL performance is high.
 ###Examples:
 •	SQL are:
 Oracle and MYSQL etc
+
+
 •	NO SQL are:
 Mongo DB and Big Table etc
 
