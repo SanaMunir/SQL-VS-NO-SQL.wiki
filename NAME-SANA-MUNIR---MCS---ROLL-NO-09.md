@@ -1,5 +1,4 @@
 
-***
 
 
 
@@ -10,19 +9,19 @@ A relational data base is a digital database whose organization is based on the 
 Each relation is a collection of tables, which are called relations hence the name Relational Database. Each relation consist of an entity or object that is in tabular format consisting columns and rows. Columns are also called attributes. Rows are also called instance or tuples.  
 ##Advantages
 •	Data independency
-***
+
 
 •	Flexibility
-***
+
 
 •	Better security
-***
+
 
 •	Data only store ones
-***
+
 
 •	Easy to use
-***
+
 
 ##Disadvantages
 •	Structure limits
