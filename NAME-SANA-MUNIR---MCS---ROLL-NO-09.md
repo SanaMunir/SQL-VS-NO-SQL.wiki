@@ -1,17 +1,29 @@
 
+***
 
 
-              #NAME          #SANA MUNIR
-                 #MCS              #ROLL NO 09
+
+              
+ 
 #Relational database or SQL
 A relational data base is a digital database whose organization is based on the relational model of data, as proposed by EF codd in 1970.The model organized data into tables of rows and columns, with a unique key of each row.
 Each relation is a collection of tables, which are called relations hence the name Relational Database. Each relation consist of an entity or object that is in tabular format consisting columns and rows. Columns are also called attributes. Rows are also called instance or tuples.  
 ##Advantages
 •	Data independency
+***
+
 •	Flexibility
+***
+
 •	Better security
+***
+
 •	Data only store ones
+***
+
 •	Easy to use
+***
+
 ##Disadvantages
 •	Structure limits
 •	Proper training required
